@@ -1,0 +1,57 @@
+ManifestFileVersion: 0
+UnityVersion: 6000.3.23f1
+CRC: 911715685
+HashAppended: 0
+AssetBundleManifest:
+  AssetBundleInfos:
+    Info_0:
+      Name: levels_01
+      Dependencies:
+        Dependency_0: shared
+    Info_1:
+      Name: levels_02
+      Dependencies:
+        Dependency_0: shared
+    Info_2:
+      Name: levels_03
+      Dependencies:
+        Dependency_0: shared
+    Info_3:
+      Name: levels_04
+      Dependencies:
+        Dependency_0: shared
+    Info_4:
+      Name: levels_05
+      Dependencies:
+        Dependency_0: shared
+    Info_5:
+      Name: levels_06
+      Dependencies:
+        Dependency_0: shared
+    Info_6:
+      Name: levels_07
+      Dependencies:
+        Dependency_0: shared
+    Info_7:
+      Name: levels_08
+      Dependencies:
+        Dependency_0: shared
+    Info_8:
+      Name: levels_09
+      Dependencies:
+        Dependency_0: shared
+    Info_9:
+      Name: levels_10
+      Dependencies:
+        Dependency_0: shared
+    Info_10:
+      Name: levels_00
+      Dependencies:
+        Dependency_0: shared
+    Info_11:
+      Name: sounds
+      Dependencies:
+        Dependency_0: shared
+    Info_12:
+      Name: shared
+      Dependencies: {}

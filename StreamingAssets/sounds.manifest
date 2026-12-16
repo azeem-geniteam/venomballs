@@ -1,0 +1,28 @@
+ManifestFileVersion: 0
+UnityVersion: 6000.3.23f1
+CRC: 14892378
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 4e516bd0f6312a4d7360696a81d6926c
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: abe0373f6a9ffad91fc3be46cb0da2ce
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 2c0d2ee649b31f7f33e4a1875d36d5ef
+HashAppended: 0
+ClassTypes:
+- Class: 83
+  Script: {instanceID: 0}
+- Class: 114
+  Script: {fileID: 11500000, guid: 1c74ab1954e870148b4edc32012ec6bc, type: 3}
+- Class: 115
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers:
+- AssemblyName: Assembly-CSharp
+  ClassName: SoundClips
+Assets:
+- Assets/_Project/_Game/Scripts/Services/SoundScriptableObject 1.asset
+Dependencies:
+- D:/AzeemSubhani/UnityProject/HungryVenomBalls/AssetBundles/WebGL/shared
