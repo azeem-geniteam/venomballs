@@ -43,27 +43,27 @@
     // banner/ribbon for a few seconds, or a permanent error message on top 
     // of the canvas if type=='error'.
     function unityShowBanner(msg, type) {
-      // function updateBannerVisibility() {
-      //   warningBanner.style.display = warningBanner.children.length ? 'block' : 'none';
-      // }
-      // var div = document.createElement('div');
-      // div.innerHTML = msg;
-      // warningBanner.appendChild(div);
-      // if (type == 'error') div.style = 'background: red; padding: 10px;';
-      // else {
-      //   if (type == 'warning') div.style = 'background: yellow; padding: 10px;';
-      //   setTimeout(function() {
-      //     warningBanner.removeChild(div);
-      //     updateBannerVisibility();
-      //   }, 5000);
-      // }
-      // updateBannerVisibility();
+       function updateBannerVisibility() {
+         warningBanner.style.display = warningBanner.children.length ? 'block' : 'none';
+       }
+       var div = document.createElement('div');
+       div.innerHTML = msg;
+       warningBanner.appendChild(div);
+       if (type == 'error') div.style = 'background: red; padding: 10px;';
+       else {
+         if (type == 'warning') div.style = 'background: yellow; padding: 10px;';
+         setTimeout(function() {
+           warningBanner.removeChild(div);
+           updateBannerVisibility();
+         }, 5000);
+       }
+       updateBannerVisibility();
     }
 
     var buildUrl = "Build";
     var loaderUrl = buildUrl + "/a688e2caf6fabe9410e70eb9be4d80d0.loader.js";
     var config = {
-      dataUrl: buildUrl + "/638092134ea44cdc84a8c4569111b192.data",
+      dataUrl: buildUrl + "/9385dd46281e29e14f53282b2757786d.data",
       frameworkUrl: buildUrl + "/b4a261f46b2f80186c253036135af3b9.framework.js",
         codeUrl: buildUrl + "/d7852a1ea3d6168f0b28915cff55a0bd.wasm",
       streamingAssetsUrl: "StreamingAssets",
@@ -92,7 +92,7 @@
 
       // To lower canvas resolution on mobile devices to gain some
       // performance, uncomment the following line:
-      // config.devicePixelRatio = 1;
+       config.devicePixelRatio = 1;
 
     } else {
       // Desktop style: Render the game canvas in a window that can be maximized to fullscreen:
@@ -229,6 +229,7 @@
             unityGameInstance = unityInstance;
             loadingBar.style.display = "none";
           }).catch((message) => {
+		unityShowBanner(message,'error');
             console.error(message);
           });
       };
