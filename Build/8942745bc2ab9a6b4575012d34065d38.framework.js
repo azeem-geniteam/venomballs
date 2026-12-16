@@ -5,7 +5,7 @@ var unityFramework = (() => {
   return (
 function(unityFramework = {})  {
 
-var Module=typeof unityFramework!="undefined"?unityFramework:{};var UNITY_MINI_BUNDLES={"runtime": "MiniBundles/mb_runtime_cdfe605a.js", "wsp2": true};
+var Module=typeof unityFramework!="undefined"?unityFramework:{};var UNITY_MINI_BUNDLES={"runtime": "MiniBundles/mb_runtime_fe84feaa.js", "wsp2": true};
 // --- Mini-bundle consumer (added post-build) ----------------------------------
 // The downloads are started from the page <head> by mb_runtime_*.js. Here the
 // framework waits for them, writes the mini bundles into Unity's virtual file
